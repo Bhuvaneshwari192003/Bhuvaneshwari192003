@@ -1,0 +1,2 @@
+{"timestamp":29013,"category":"nimbus_events","name":"enroll_failed","extra":{"experiment":"pin-frequently-used-websites-en-promo-rollout-no-min-version","reason":"feature-conflict","glean_timestamp":"1764644771867"}}
+{"timestamp":58705,"category":"nimbus_events","name":"enroll_failed","extra":{"reason":"feature-conflict","experiment":"pin-frequently-used-websites-en-promo-rollout-no-min-version","glean_timestamp":"1764644801559"}}
